@@ -90,6 +90,13 @@ const PLUGINS = [
     projectDir: path.resolve(NPS_ROOT, "..", "NPS·Minecraft Java", "NpsDynamicIsland"),
     csproj: "NpsDynamicIsland.csproj",
   },
+  {
+    slug: "daysinfo",
+    label: "倒数日",
+    marketId: null,
+    projectDir: path.join(NPS_ROOT, "NpsDaysInfo"),
+    csproj: "NpsDaysInfo.csproj",
+  },
 ];
 
 const argv = process.argv.slice(2);

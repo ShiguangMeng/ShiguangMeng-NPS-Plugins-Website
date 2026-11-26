@@ -24,3 +24,6 @@ npm-debug.log*
 
 # VitePress 构建临时目录
 docs/.vitepress/.temp/
+
+# vitepress 构建中途中断会残留的临时配置
+config.mts.timestamp-*.mjs

@@ -1,9 +1,9 @@
 ---
 title: 更新日志
-description: 拾光梦自制的五个 NotchPeninsula 灵动岛插件的全部版本更新记录。
+description: 拾光梦自制的七个 NotchPeninsula 灵动岛插件的全部版本更新记录。
 ---
 
-这五个插件的完整版本更新记录。每个插件一个独立分区，也可以从左侧目录直接进入某个插件。
+这七个插件的完整版本更新记录。每个插件一个独立分区，也可以从左侧目录直接进入某个插件。
 
 ## 版本号怎么看
 
@@ -20,11 +20,12 @@ description: 拾光梦自制的五个 NotchPeninsula 灵动岛插件的全部版
 | 插件 | 最新版本 | 版本数 | 最近更新 | 日志 |
 | --- | --- | --- | --- | --- |
 | 局域网推送网桥 | **v1.7.0** | 9 | 2026-10-17 | [查看](/changelog/pushbridge) |
-| 双因素验证 | **v1.4.1** | 8 | 2026-11-14 | [查看](/changelog/twofactor) |
+| 双因素验证 | **v1.4.2** | 9 | 2026-11-27 | [查看](/changelog/twofactor) |
 | 剪贴板历史 | **v1.1.4** | 6 | 2026-11-14 | [查看](/changelog/clipboard) |
 | 音量控制 | **v1.1.8** | 7 | 2026-11-14 | [查看](/changelog/volume) |
-| 媒体增强 | **v1.8.2** | 12 | 2026-11-14 | [查看](/changelog/mediaenhancement) |
+| 媒体增强 | **v1.8.15** | 13 | 2026-11-27 | [查看](/changelog/mediaenhancement) |
 | NPS · Minecraft | **v1.1.2** | 5 | 2026-11-14 | [查看](/changelog/minecraft) |
+| 倒数日 | **v1.0.1** | 2 | 2026-11-27 | [查看](/changelog/daysinfo) |
 
 ## 改动标签说明
 
