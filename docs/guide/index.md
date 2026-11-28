@@ -9,7 +9,7 @@ description: 从零开始：安装 NotchPeninsula 宿主、把插件放进 plugi
 
 这些插件全部运行在 **NotchPeninsula（灵动岛）** 之上，宿主是开源项目，插件本身是放在它目录里的 dll。
 
-1. 从 [NPS官网](https://nps.georgewu.top) 或 [宿主 GitHub 仓库](https://github.com/GEORGEWWWWU/NotchPeninsula) 获取并安装 NotchPeninsula；
+1. 从 [NPS官网](https://nps.georgewu.top) 或 [宿主 GitHub 仓库](https://github.com/GEORGEWWWU/NotchPeninsula) 获取并安装 NotchPeninsula；
 2. 启动一次，确认屏幕顶部中央出现灵动岛（一条黑色胶囊）；
 3. 记下程序的安装目录 —— 下面要用到它下面的 `plugins` 文件夹。
 

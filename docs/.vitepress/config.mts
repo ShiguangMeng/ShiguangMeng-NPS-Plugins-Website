@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const REPO = 'https://github.com/ShiguangMeng/ShiguangMeng-NPS-Plugins-Website'
-const HOST_REPO = 'https://github.com/GEORGEWWWWU/NotchPeninsula'
+const HOST_REPO = 'https://github.com/GEORGEWWWU/NotchPeninsula'
 const MARKET = 'https://nps.georgewu.top/market'
 
 /** 每个插件独立一个分区：配置教程 + 更新日志 */
