@@ -9,7 +9,7 @@ description: NpsMediaEnhancement 的完整使用说明：内置 PlayerCap、本�
 | --- | --- |
 | 插件标识 | `com.nps.mediaenhancement` |
 | 显示名称 | 媒体增强 |
-| 当前版本 | **1.8.15** |
+| 当前版本 | **1.8.16** |
 | 交付形态 | **单个 dll**（附 `plugin.json`，目录型分发包） |
 | 宿主要求 | **NotchPeninsula 2.2.3 及以上**（目标框架 `net10.0-windows10.0.19041.0`）。1.8.2 起使用宿主的逐元素文字明暗 API，低于 2.2.3 会把本插件判为不兼容而不加载 |
 

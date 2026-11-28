@@ -93,7 +93,7 @@ const PLUGINS = [
   {
     slug: "daysinfo",
     label: "倒数日",
-    marketId: null,
+    marketId: "npsdaysinfo",
     projectDir: path.join(NPS_ROOT, "NpsDaysInfo"),
     csproj: "NpsDaysInfo.csproj",
   },

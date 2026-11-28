@@ -78,7 +78,7 @@ NotchPeninsula 安装目录\
 | [双因素验证](/guide/twofactor) | `Nps2FA.dll` | `com.nps.twofactor` | 1.4.2 | TOTP 验证码上岛，点一下即复制 |
 | [剪贴板历史](/guide/clipboard) | `NpsClipboard.dll` | `com.nps.clipboard` | 1.1.4 | 复制过的东西随时找回来 |
 | [音量控制](/guide/volume) | `NpsVolumeControl.dll` | `com.nps.volumecontrol` | 1.1.8 | 总音量上岛，滚轮直接调 |
-| [媒体增强](/guide/mediaenhancement) | `NpsMediaEnhancement.dll` | `com.nps.mediaenhancement` | 1.8.15 | 歌词、进度、频谱、配色与描边、设置窗口与 MSP 接入 |
+| [媒体增强](/guide/mediaenhancement) | `NpsMediaEnhancement.dll` | `com.nps.mediaenhancement` | 1.8.16 | 歌词、进度、频谱、配色与描边、设置窗口与 MSP 接入 |
 | [NPS · Minecraft](/guide/minecraft) | `NpsMinecraft.dll` | `com.nps.dynamicisland` | 1.1.2 | 把 Minecraft 状态镜像到桌面 |
 | [倒数日](/guide/daysinfo) | `NpsDaysInfo.dll` | `com.nps.daysinfo` | 1.0.1 | 日期倒计时上岛，到期当天满屏粒子庆祝 |
 

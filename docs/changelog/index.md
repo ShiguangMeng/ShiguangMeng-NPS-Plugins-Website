@@ -23,7 +23,7 @@ description: 拾光梦自制的七个 NotchPeninsula 灵动岛插件的全部版
 | 双因素验证 | **v1.4.2** | 9 | 2026-11-27 | [查看](/changelog/twofactor) |
 | 剪贴板历史 | **v1.1.4** | 6 | 2026-11-14 | [查看](/changelog/clipboard) |
 | 音量控制 | **v1.1.8** | 7 | 2026-11-14 | [查看](/changelog/volume) |
-| 媒体增强 | **v1.8.15** | 13 | 2026-11-27 | [查看](/changelog/mediaenhancement) |
+| 媒体增强 | **v1.8.16** | 14 | 2026-11-27 | [查看](/changelog/mediaenhancement) |
 | NPS · Minecraft | **v1.1.2** | 5 | 2026-11-14 | [查看](/changelog/minecraft) |
 | 倒数日 | **v1.0.1** | 2 | 2026-11-27 | [查看](/changelog/daysinfo) |
 
