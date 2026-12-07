@@ -5,6 +5,10 @@ description: Nps2FA 的完整使用说明：从平台取密钥、扫码添加、
 
 一个跑在灵动岛上的 2FA 验证码插件。在岛上直接看 / 复制验证码，在自带窗口里管理多个平台的密钥。
 
+::: info 源码仓库
+[ShiguangMeng/Nps2FA](https://github.com/ShiguangMeng/Nps2FA) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ## 一、60 秒上手
 
 1. 把 `Nps2FA.dll` 放进宿主的 `plugins\` 目录（与别的插件放在一起）；

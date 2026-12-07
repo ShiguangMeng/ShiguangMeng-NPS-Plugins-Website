@@ -4,15 +4,17 @@ const REPO = 'https://github.com/ShiguangMeng/ShiguangMeng-NPS-Plugins-Website'
 const HOST_REPO = 'https://github.com/GEORGEWWWU/NotchPeninsula'
 const MARKET = 'https://nps.georgewu.top/market'
 
-/** 每个插件独立一个分区：配置教程 + 更新日志 */
+const GITHUB = 'https://github.com/ShiguangMeng'
+
+/** 每个插件独立一个分区：配置教程 + 更新日志 + 源码仓库 */
 const PLUGINS = [
-  { text: '局域网推送网桥', guide: '/guide/pushbridge', log: '/changelog/pushbridge' },
-  { text: '双因素验证', guide: '/guide/twofactor', log: '/changelog/twofactor' },
-  { text: '剪贴板历史', guide: '/guide/clipboard', log: '/changelog/clipboard' },
-  { text: '音量控制', guide: '/guide/volume', log: '/changelog/volume' },
-  { text: '媒体增强', guide: '/guide/mediaenhancement', log: '/changelog/mediaenhancement' },
-  { text: 'NPS · Minecraft', guide: '/guide/minecraft', log: '/changelog/minecraft' },
-  { text: '倒数日', guide: '/guide/daysinfo', log: '/changelog/daysinfo' }
+  { text: '局域网推送网桥', guide: '/guide/pushbridge', log: '/changelog/pushbridge', repo: `${GITHUB}/NpsPushBridge` },
+  { text: '双因素验证', guide: '/guide/twofactor', log: '/changelog/twofactor', repo: `${GITHUB}/Nps2FA` },
+  { text: '剪贴板历史', guide: '/guide/clipboard', log: '/changelog/clipboard', repo: `${GITHUB}/NpsClipboard` },
+  { text: '音量控制', guide: '/guide/volume', log: '/changelog/volume', repo: `${GITHUB}/NpsVolumeControl` },
+  { text: '媒体增强', guide: '/guide/mediaenhancement', log: '/changelog/mediaenhancement', repo: `${GITHUB}/NpsMediaEnhancement` },
+  { text: 'NPS · Minecraft', guide: '/guide/minecraft', log: '/changelog/minecraft', repo: `${GITHUB}/NpsMinecraft` },
+  { text: '倒数日', guide: '/guide/daysinfo', log: '/changelog/daysinfo', repo: `${GITHUB}/NpsDaysInfo` }
 ]
 
 const sidebar = [
@@ -25,7 +27,8 @@ const sidebar = [
     collapsed: false,
     items: [
       { text: '配置教程', link: p.guide },
-      { text: '更新日志', link: p.log }
+      { text: '更新日志', link: p.log },
+      { text: '源码仓库', link: p.repo }
     ]
   })),
   {

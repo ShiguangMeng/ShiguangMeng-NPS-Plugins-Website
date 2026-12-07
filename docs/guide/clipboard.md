@@ -5,6 +5,10 @@ description: 剪贴板历史插件的使用说明：岛上图标与预览、历�
 
 「剪贴板历史」是灵动岛插件：只要插件处于加载状态，它就持续监听系统剪贴板，把每次复制的内容记成历史，供你随时找回、重新复制。
 
+::: info 源码仓库
+[ShiguangMeng/NpsClipboard](https://github.com/ShiguangMeng/NpsClipboard) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ## 一、岛上图标（常驻）
 
 - 岛上会常驻一枚**剪贴板图标**。

@@ -19,6 +19,10 @@ description: NpsMediaEnhancement 的完整使用说明：内置 PlayerCap、本�
 歌词会一直停在第一行。本插件改用「真实进度源 + 自研歌词引擎」来解决这件事。
 :::
 
+::: info 源码仓库
+[ShiguangMeng/NpsMediaEnhancement](https://github.com/ShiguangMeng/NpsMediaEnhancement) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ## 一、安装
 
 1. 把 `NpsMediaEnhancement.dll` 放进宿主 `plugins\` 目录；若用的是目录型分发包，

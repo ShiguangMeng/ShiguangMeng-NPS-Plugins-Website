@@ -5,6 +5,10 @@ description: 把手机通知经局域网推送到灵动岛的完整配置流程�
 
 把手机上的通知推到电脑的灵动岛。教程分两段：**先配置电脑端**（安装插件、放行防火墙、开启服务），**再配置手机端**（SMSForwarder 转发规则）。
 
+::: info 源码仓库
+[ShiguangMeng/NpsPushBridge](https://github.com/ShiguangMeng/NpsPushBridge) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ::: warning 前置条件
 手机与电脑必须连在**同一个局域网**（同一台路由器 / 同一个 Wi-Fi）。
 手机走移动数据、或电脑开着 VPN / 代理时，通常连不通。

@@ -6,6 +6,10 @@ description: 倒数日插件的使用说明：岛上图标、事件列表与翻�
 「倒数日」把日期倒计时搬上灵动岛：岛上只有一枚日历图标，点开是事件列表与完整设置；
 事件到期当天，满屏粒子会向岛体汇聚成环，与岛内提醒同帧到达。
 
+::: info 源码仓库
+[ShiguangMeng/NpsDaysInfo](https://github.com/ShiguangMeng/NpsDaysInfo) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ## 一、安装
 
 1. 下载 `NpsDaysInfo.dll`；

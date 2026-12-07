@@ -18,6 +18,18 @@ description: 从零开始：安装 NotchPeninsula 宿主、把插件放进 plugi
 在每个插件的教程页顶部都标注了，安装前扫一眼即可。
 :::
 
+::: info 插件源码
+每个插件都是独立开源仓库，源码、Issue 反馈与发行版 dll 都在 GitHub 上（各教程页顶部也有「源码仓库」入口）：
+
+[推送网桥](https://github.com/ShiguangMeng/NpsPushBridge) ·
+[双因素验证](https://github.com/ShiguangMeng/Nps2FA) ·
+[剪贴板历史](https://github.com/ShiguangMeng/NpsClipboard) ·
+[音量控制](https://github.com/ShiguangMeng/NpsVolumeControl) ·
+[媒体增强](https://github.com/ShiguangMeng/NpsMediaEnhancement) ·
+[NPS · Minecraft](https://github.com/ShiguangMeng/NpsMinecraft) ·
+[倒数日](https://github.com/ShiguangMeng/NpsDaysInfo)
+:::
+
 ## 二、把插件放进去
 
 宿主从**与主程序同级的 `plugins` 文件夹**读取插件：

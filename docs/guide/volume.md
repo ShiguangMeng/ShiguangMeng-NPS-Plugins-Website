@@ -11,6 +11,10 @@ description: 把系统主音量搬上灵动岛：收起态悬浮调节、岛上�
 | 交付形态 | **单个 dll**（无需额外文件） |
 | 宿主要求 | NotchPeninsula `1.9.3` 及以上（目标框架 `net10.0-windows10.0.19041.0`） |
 
+::: info 源码仓库
+[ShiguangMeng/NpsVolumeControl](https://github.com/ShiguangMeng/NpsVolumeControl) —— 源码、Issue 反馈与发行版 dll 都在这里。
+:::
+
 ## 一、安装
 
 1. 把 `NpsVolumeControl.dll` 放进宿主 `plugins\` 目录（与宿主 exe 同级的文件夹）。

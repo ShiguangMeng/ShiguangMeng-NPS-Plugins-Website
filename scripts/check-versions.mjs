@@ -73,7 +73,7 @@ const PLUGINS = [
     slug: "volume",
     label: "音量控制",
     marketId: "npsvolumecontrol",
-    projectDir: path.join(NPS_ROOT, "NpsTaskbarIsland"),
+    projectDir: path.join(NPS_ROOT, "NpsVolumeControl"),
     csproj: "NpsVolumeControl.csproj",
   },
   {

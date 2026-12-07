@@ -12,6 +12,10 @@ description: 把 Minecraft 的挖掘进度、方块余量、手持物品与耐�
 
 两者由同一条本地回环 UDP 链路驱动：**模组采集并推送，插件接收并呈现**。
 
+::: info 源码仓库
+[ShiguangMeng/NpsMinecraft](https://github.com/ShiguangMeng/NpsMinecraft) —— 插件与 Fabric 模组同仓，源码、Issue 反馈与发行版都在这里。
+:::
+
 ## 一、能力总览
 
 **游戏端不再绘制任何界面** —— 动态岛只呈现在 Windows 桌面上。模组只做三件事：
