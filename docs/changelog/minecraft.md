@@ -5,6 +5,10 @@ description: NPS · Minecraft（NpsMinecraft）的版本更新记录。
 
 共 **5 个版本、20 项改动**。当前最新版本 **v1.1.2**（2026-11-14）。
 
+> 本页记录的是 **NPS 插件（`NpsMinecraft.dll`）** 的版本。模组侧另有一个独立版本号（当前 **1.1.0**），
+> 用一份共享核心覆盖 **13 个 Minecraft 版本 × Fabric / Forge / NeoForge**，
+> 选包与矩阵见[配置教程 §2.2](/guide/minecraft)。
+
 ## v1.1.2 <span class="rel-date">2026-11-14</span> <span class="rel-badge">最新</span>
 
 - <span class="rel-tag rel-opt">优化</span> **取色改走宿主公开的逐元素明暗 API**：组件里的方块名 / 百分比 / 耐久数值、详情页每一行文字，以及耐久弧、挖掘弧、耐久条，都按自己脚下那块底色判黑白。判定与平滑交给宿主（24×6 网格，已把玻璃的明度补偿与雾度算进去），实体 / 亚克力 / 液态玻璃同一套口径

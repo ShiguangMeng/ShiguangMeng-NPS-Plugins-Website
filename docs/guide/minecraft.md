@@ -1,19 +1,24 @@
 ---
 title: NPS · Minecraft
-description: 把 Minecraft 的挖掘进度、方块余量、手持物品与耐久镜像到灵动岛。含 Fabric 模组与 NPS 插件的双端安装、配置与排查。
+description: 把 Minecraft 的挖掘进度、方块余量、手持物品与耐久镜像到灵动岛。模组覆盖 Minecraft Java 1.16.5 ~ 26.3 全版本，支持 Fabric / Forge / NeoForge 三种加载器；插件一份 dll 通吃全部版本。
 ---
 
 把 Minecraft 里的**挖掘进度**、**方块放置余量**、**当前手持物品与耐久**，实时镜像到 Windows 的 NotchPeninsula 灵动岛。
 
 | 作品 | 目录 | 平台 | 技术栈 |
 | --- | --- | --- | --- |
-| **NPS · Minecraft（模组）** | `DynamicIsland-MC/` | Minecraft Java 26.1.2 | Fabric Loom 1.18.2 · Java 25 |
-| **NPS · Minecraft（插件）** | `NpsDynamicIsland/` | Windows · NotchPeninsula | C# · .NET 10 · SkiaSharp 2.88 |
+| **NPS · Minecraft（模组）** | `mod/` | Minecraft Java **1.16.5 ~ 26.3** · Fabric / Forge / NeoForge | 共享核心 + 13 个版本垫片 · Java 8 / 17 / 21 / 25 |
+| **NPS · Minecraft（插件）** | `NpsDynamicIsland/` | Windows · NotchPeninsula（**与 MC 版本无关**） | C# · .NET 10 · SkiaSharp 2.88 |
 
 两者由同一条本地回环 UDP 链路驱动：**模组采集并推送，插件接收并呈现**。
 
+::: tip 全版本支持
+模组用一份共享核心覆盖 **13 个 Minecraft 版本 × 3 种加载器**，共 **35 个制品**；
+插件端只认 UDP 报文，**一份 dll 通吃全部 MC 版本**。完整矩阵与选包方法见下文 **2.2 版本矩阵**。
+:::
+
 ::: info 源码仓库
-[ShiguangMeng/NpsMinecraft](https://github.com/ShiguangMeng/NpsMinecraft) —— 插件与 Fabric 模组同仓，源码、Issue 反馈与发行版都在这里。
+[ShiguangMeng/NpsMinecraft](https://github.com/ShiguangMeng/NpsMinecraft) —— 插件与模组（含 Fabric / Forge / NeoForge 三平台）同仓，源码、Issue 反馈与发行版都在这里。
 :::
 
 ## 一、能力总览
@@ -41,7 +46,7 @@ description: 把 Minecraft 的挖掘进度、方块余量、手持物品与耐�
 ### 1.1 数据链路
 
 ```
-Fabric 模组                                   NotchPeninsula 插件
+模组（任一加载器）                            NotchPeninsula 插件
 ┌───────────────────────┐                    ┌────────────────────────┐
 │ MiningTracker         │                    │ IslandLinkServer       │
 │ PlacementTracker      │──UDP 127.0.0.1──▶ │  :25585                │
@@ -74,17 +79,46 @@ DI|PING
 
 | 端 | 要求 |
 | --- | --- |
-| Minecraft | Java 版 **26.1.2** + **Fabric Loader ≥ 0.19.3** |
-| 模组依赖 | **Fabric API**（26.1.2 对应版本，如 `0.155.3+26.1.2`） |
-| NotchPeninsula | 已安装并运行（插件目录 `plugins\` 与主程序同级） |
+| Minecraft | Java 版 **1.16.5 ~ 26.3**，加载器任选 **Fabric / Forge / NeoForge**（Quilt 装 Fabric 制品，需 QFAPI 提供 Fabric API 兼容层） |
+| Java | 1.16.5 用 **8**；1.18.2 ~ 1.20.4 用 **17**；1.20.6 ~ 1.21.11 用 **21**；26.x 用 **25** |
+| 模组依赖 | **仅 Fabric** 需要 Fabric API（版本与 MC 对应）；Forge / NeoForge 无额外前置 |
+| NotchPeninsula | **2.2.3 及以上**（该版本起提供逐元素明暗 API，低于此版本会把本插件判为不兼容），已安装并运行（插件目录 `plugins\` 与主程序同级） |
 
-### 2.2 安装模组
+### 2.2 版本矩阵
 
-1. 把 `nps-minecraft-1.0.0.jar` 复制到游戏目录的 `mods\` 文件夹。
-2. 同时确认 `mods\` 中存在 **Fabric API**。
-3. 启动游戏。按键设置中会出现「NPS · Minecraft」分类，`G` 键用于把当前手持物品唤出到岛上。
+| Minecraft | Fabric | Forge | NeoForge | Java |
+| --- | --- | --- | --- | --- |
+| 26.3 | ✓ | ✓ | ✓ | 25 |
+| 26.1.2 | ✓ | ✓ | ✓ | 25 |
+| 1.21.11 | ✓ | ✓ | ✓ | 21 |
+| 1.21.8 | ✓ | ✓ | ✓ | 21 |
+| 1.21.5 | ✓ | ✓ | ✓ | 21 |
+| 1.21.4 | ✓ | ✓ | ✓ | 21 |
+| 1.21.1 | ✓ | ✓ | ✓ | 21 |
+| 1.20.6 | ✓ | ✓ | ✓ | 21 |
+| 1.20.4 | ✓ | ✓ | ✓ | 17 |
+| 1.20.1 | ✓ | ✓ | — | 17 |
+| 1.19.2 | ✓ | ✓ | — | 17 |
+| 1.18.2 | ✓ | ✓ | — | 17 |
+| 1.16.5 | ✓ | ✓ | — | 8 |
 
-### 2.3 安装插件
+- **13 个版本、35 个制品**（1.20.1 及更早没有 NeoForge，所以不是 13 × 3）。
+- 模组与插件是两个独立版本号：模组随 MC 版本出制品，插件（`NpsMinecraft.dll`）只有一份。
+- 未列出的版本不保证可用 —— 模组用到的公开 API 在新版本可能被移除。
+
+### 2.3 安装模组
+
+从 [Releases](https://github.com/ShiguangMeng/NpsMinecraft/releases) 下载**与你的 MC 版本和加载器对应**的 jar，复制到游戏目录的 `mods\`。
+
+制品命名规则：`nps-minecraft-<模组版本>-<MC 版本>-<加载器>.jar`，例如
+`nps-minecraft-1.1.0-1.20.1-forge.jar`。**MC 版本排在加载器之前**是有意的 ——
+PCL2 等启动器会向 ModLauncher 传 `-DignoreList=...,forge-,...`，文件名含 `forge-` 的 jar 会被静默排除。
+
+1. Fabric 还需在 `mods\` 中放入**同版本的 Fabric API**。
+2. 启动游戏，日志里会出现 `[DynamicIsland] 客户端已接入，游戏状态将镜像到灵动岛`。
+3. 按键设置中会出现「NPS · Minecraft」分类，`G` 键用于把当前手持物品唤出到岛上。
+
+### 2.4 安装插件
 
 1. 把 `NpsMinecraft.dll` 复制到 `NotchPeninsula\plugins\`（或复制整个 `NpsMinecraft\` 文件夹，
    内含 dll 与 `plugin.json`）。
@@ -159,20 +193,27 @@ DI|PING
 
 ### 6.1 模组
 
-需要 **JDK 25**（Fabric 26.1 要求）。
+需要 **JDK 25**（一份 `javac` 用 `--release` 产出 8 / 17 / 21 / 25 四代字节码），以及
+`.workbuddy/probe` 下各版本的客户端 jar（已重映射到 mojmap）、映射文件与加载器构件。
+整套构建**完全离线**，不走 Gradle —— `maven.fabricmc.net` 国内实测 4～13 KB/s 且下载不支持续传。
 
-```bash
-cd DynamicIsland-MC
-./gradlew build          # 产物：build/libs/nps-minecraft-1.0.0.jar
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File mod\tools\build.ps1
+# 全部 35 个制品 → dist\fabric\、dist\forge\、dist\neoforge\
+
+# 只做一个组合
+powershell -NoProfile -ExecutionPolicy Bypass -File mod\tools\build.ps1 -Loader forge -McVersion 1.20.1
+
+# 不重新编译，只复核现有制品
+powershell -NoProfile -ExecutionPolicy Bypass -File mod\tools\build.ps1 -VerifyOnly
 ```
 
-工程自带 Gradle Wrapper，其分发地址已指向国内镜像（腾讯云），无需另装 Gradle。
+每个组合依次执行 **compile → remap → package → link → check**：编译用该版本客户端 jar 与加载器作
+classpath；`RemapTool`（ASM）把 mojmap 成员改写成该加载器的运行时命名（intermediary / 新老 SRG）；
+`LinkCheck` 再把每个 Minecraft 成员引用拿到运行时命名空间解析，提前发现 `NoSuchMethodError`。
 
-> **依赖策略**：`build.gradle` 只声明实际用到的 4 个 Fabric API 模块
-> （`fabric-api-base`、`fabric-lifecycle-events-v1`、`fabric-key-mapping-api-v1`、`fabric-rendering-v1`），
-> 而不是聚合包 `net.fabricmc.fabric-api:fabric-api`。聚合包会一次拉取四十余个子模块、
-> 其中数个数 MB，在慢速网络下极易超时；按需引入把首次构建的下载量降到十分之一左右。
-> 运行时所需的完整 Fabric API 由 `fabric.mod.json` 的 `depends` 声明，玩家自行安装。
+`mod\tools\matrix.ps1` 是版本、平台、命名空间与依赖路径的唯一事实源。
+旧的 `DynamicIsland-MC\` 是只支持 26.1.2 Fabric 的历史实现（Gradle 工程），已被 `mod\` 取代，仅作参考。
 
 ### 6.2 插件
 
@@ -190,7 +231,7 @@ dotnet build NpsDynamicIsland.csproj -c Release
 
 ::: tip 命名说明
 工程目录与工程文件名仍是 `NpsDynamicIsland`，只有**产物**按 `NPS · Minecraft` 统一命名
-（`NpsMinecraft.dll` 与 `nps-minecraft-1.0.0.jar`）—— 宿主插件目录里其余插件也都是
+（`NpsMinecraft.dll` 与 `nps-minecraft-1.1.0-<MC 版本>-<加载器>.jar`）—— 宿主插件目录里其余插件也都是
 `NpsXxx.dll` 这种纯 ASCII 形式，跟着这个习惯走最省事。
 :::
 
@@ -227,4 +268,4 @@ dotnet build NpsDynamicIsland.csproj -c Release
 ## 八、约束声明
 
 - **零宿主源码修改**：插件只通过宿主公开的插件契约交互，宿主仓库保持逐字节未改动；
-- 模组不注入游戏内部私有状态，全部使用公开 API 与 Fabric 提供的事件。
+- 模组不注入游戏内部私有状态，全部使用公开 API 与加载器提供的事件（Fabric / Forge / NeoForge 各一层平台垫片）。
